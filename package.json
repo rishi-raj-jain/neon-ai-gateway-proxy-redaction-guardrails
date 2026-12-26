@@ -1,0 +1,22 @@
+{
+  "name": "neon-ai-gateway-proxy-redaction-guardrails",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p ."
+  },
+  "dependencies": {
+    "@neon/functions": "^0.12.0",
+    "hono": "^4.13.27",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "@google/genai": "^3.12.0",
+    "@neon/config": "^1.19.0",
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.23.1",
+    "openai": "^7.80.0",
+    "typescript": "^5.9.3"
+  }
+}
